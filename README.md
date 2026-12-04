@@ -4,7 +4,7 @@
 
 ## 快速开始
 
-1. 前往 [Releases 最新版本](https://github.com/daha1216/komari-desktop-card/releases/latest) 下载 `Komari-Desktop-MyGo-v0.9.0-windows-x64.zip`（或单文件 `Komari-Desktop-MyGo.exe`），解压到长期保留的可写目录后双击运行。示例模式可附加 `--demo` 参数启动。
+1. 前往 [Releases 最新版本](https://github.com/daha1216/komari-desktop-card/releases/latest) 下载 `Komari-Desktop-MyGo-v0.9.1-windows-x64.zip`（或单文件 `Komari-Desktop-MyGo.exe`），解压到长期保留的可写目录后双击运行。示例模式可附加 `--demo` 参数启动。
 2. 在主控制台「连接与更新」页配置连接方式：
    - **HTTPS 直连**：填写面板地址；公开面板留空账号密码即可，私有面板可使用账号密码（支持两步验证）或密钥登录。
    - **SSH 隧道**：适用于仅监听服务器本机回环端口的面板，填写 SSH 主机、端口、用户名、私钥文件、已核验的 `known_hosts` 文件及远端回环端口。程序仅用于建立只读转发隧道，不会向服务器部署文件或执行远端命令。
