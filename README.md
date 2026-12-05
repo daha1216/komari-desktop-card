@@ -84,3 +84,31 @@
 
 - 所有面板地址、账号密码与密钥凭据均由 Windows 系统加密机制仅保存在当前本机用户配置中，绝不上传第三方服务器。
 - 第三方开源组件许可说明见发行压缩包内的 `THIRD-PARTY-NOTICES.txt`。
+
+---
+
+## 致谢
+
+感谢以下开源项目、生态作者与社区主题仓库的支持与启发，所有上游项目与主题设计均归原作者所有：
+
+### 核心生态与技术参考
+
+- [komari-monitor/komari](https://github.com/komari-monitor/komari) — 开源轻量服务器监控面板与探针项目
+- [egoist/mygo](https://github.com/egoist/mygo) — 原生跨平台桌面应用框架，为本客户端的主控制台、系统托盘与窗口管理提供底层支持
+- [ferloom/Wireless-Device-Battery-Monitor](https://github.com/ferloom/Wireless-Device-Battery-Monitor) — Windows 任务栏原生透明小组件的实现思路参考
+- [rainmeter/rainmeter](https://github.com/rainmeter/rainmeter) — Windows 11 显示桌面（`Win+D`）桌面组件保活方案参考
+
+### 10 套社区主题（皮肤）仓库
+
+| 主题名称 | 原版开源仓库 |
+| :--- | :--- |
+| **Glassmorphism** | [sanrokamlan-prog/komari-theme-Glassmorphism](https://github.com/sanrokamlan-prog/komari-theme-Glassmorphism) |
+| **Glassmorphism Enhanced** | [casiuna/Glassmorphism-Enhanced](https://github.com/casiuna/Glassmorphism-Enhanced) |
+| **Horizon** | [Dowsion-dev/Komari-Theme-Horizon](https://github.com/Dowsion-dev/Komari-Theme-Horizon) |
+| **LuminaPlus** | [shanyang242/Komari-Theme-LuminaPlus](https://github.com/shanyang242/Komari-Theme-LuminaPlus) |
+| **Komari Next** | [tonyliuzj/komari-next](https://github.com/tonyliuzj/komari-next) |
+| **Mochi** | [svnmoe/komari-web-mochi](https://github.com/svnmoe/komari-web-mochi) |
+| **Transit** | [yyy622hhh/komari-theme-transit](https://github.com/yyy622hhh/komari-theme-transit) |
+| **Material** | [Liebesfreud/Komari-Material](https://github.com/Liebesfreud/Komari-Material) |
+| **Ink** | [jacob-bytes/komari-theme-ink](https://github.com/jacob-bytes/komari-theme-ink) |
+| **Butterfly** | [TomorrowX6/Komari-Butterfly](https://github.com/TomorrowX6/Komari-Butterfly) |
