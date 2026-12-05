@@ -10,7 +10,7 @@
 
 原生任务栏常驻监控 · 10 套社区复刻桌面卡片（34 种形态） · 托盘集群速览 · 多页原生主控制台
 
-[立即下载 v0.10.0](https://github.com/daha1216/komari-desktop-card/releases/latest) · [功能一览](#核心功能) · [快速开始](#快速开始) · [安全与隐私](#安全与隐私)
+[立即下载 v0.10.1](https://github.com/daha1216/komari-desktop-card/releases/latest) · [功能一览](#核心功能) · [快速开始](#快速开始) · [安全与隐私](#安全与隐私)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ### 2. 原生 Windows 任务栏监控小组件
 
-默认开启，原生透明贴合 Windows 10 / 11 主显示器任务栏（兼容居中与左对齐任务栏、深浅系统主题及高 DPI 缩放）。支持 **任务栏左侧 / 右侧自由停靠**、**4 套预设方案**、**指标自由勾选与从左到右排序**，以及全屏自动隐藏、重启资源管理器自动重挂与极低资源占用（稳态单帧重绘约 `0.33 ms`）。
+默认开启，原生透明贴合 Windows 10 / 11 主显示器任务栏（兼容居中与左对齐任务栏、深浅系统主题及高 DPI 缩放）。支持 **任务栏左侧 / 右侧自由停靠**、**4 套预设方案**、**9 项指标自由勾选与从左到右排序**（实时网速 / 平均延迟 / 丢包率 / CPU / 内存 / 磁盘 / 负载 / 已用流量 / 节点简称），以及全屏自动隐藏、重启资源管理器自动重挂与极低资源占用（稳态单帧重绘约 `0.33 ms`）。
 
 ![原生 Windows 任务栏监控小组件多形态预览](docs/screenshots/taskbar-widget-live.png)
 
@@ -66,7 +66,7 @@
 
 ## 快速开始
 
-1. 前往 [Releases 最新版本](https://github.com/daha1216/komari-desktop-card/releases/latest) 下载 `Komari-Desktop-MyGo-v0.10.0-windows-x64.zip`（或便携单文件 `Komari-Desktop-MyGo.exe`），解压到长期保留的可写目录后双击运行。
+1. 前往 [Releases 最新版本](https://github.com/daha1216/komari-desktop-card/releases/latest) 下载 `Komari-Desktop-MyGo-v0.10.1-windows-x64.zip`（或便携单文件 `Komari-Desktop-MyGo.exe`），解压到长期保留的可写目录后双击运行。
    - 如需免连接直接体验界面，可附加 `--demo` 参数启动演示模式。
 2. 在主控制台「连接与更新」页配置你的 Komari 面板连接方式：
    - **HTTPS 直连**：填写面板地址；公开面板留空账号密码即可，私有面板支持账号密码（含两步验证）或密钥登录。
