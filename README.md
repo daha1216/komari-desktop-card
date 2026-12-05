@@ -10,11 +10,11 @@
 
 原生任务栏常驻监控 · 10 套社区复刻桌面卡片（34 种形态） · 托盘集群速览 · 多页原生主控制台
 
-[立即下载 v0.10.1](https://github.com/daha1216/komari-desktop-card/releases/latest) · [功能一览](#核心功能) · [快速开始](#快速开始) · [安全与隐私](#安全与隐私) · [致谢](#致谢)
+[立即下载 v0.10.2](https://github.com/daha1216/komari-desktop-card/releases/latest) · [功能一览](#核心功能) · [快速开始](#快速开始) · [安全与隐私](#安全与隐私) · [致谢](#致谢)
 
 <br />
 
-![Komari Desktop v0.10.1 全景展示](docs/screenshots/hero-showcase.png)
+![Komari Desktop v0.10.2 全景展示](docs/screenshots/hero-showcase.png)
 
 </div>
 
@@ -70,7 +70,7 @@
 
 ## 快速开始
 
-1. 前往 [Releases 最新版本](https://github.com/daha1216/komari-desktop-card/releases/latest) 下载 `Komari-Desktop-MyGo-v0.10.1-windows-x64.zip`（或便携单文件 `Komari-Desktop-MyGo.exe`），解压到长期保留的可写目录后双击运行。
+1. 前往 [Releases 最新版本](https://github.com/daha1216/komari-desktop-card/releases/latest) 下载 `Komari-Desktop-MyGo-v0.10.2-windows-x64.zip`（或便携单文件 `Komari-Desktop-MyGo.exe`），解压到长期保留的可写目录后双击运行。
    - 如需免连接直接体验界面，可附加 `--demo` 参数启动演示模式。
 2. 在主控制台「连接与更新」页配置你的 Komari 面板连接方式：
    - **HTTPS 直连**：填写面板地址；公开面板留空账号密码即可，私有面板支持账号密码（含两步验证）或密钥登录。
