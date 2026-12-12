@@ -10,11 +10,11 @@
 
 原生任务栏常驻监控 · 10 套社区复刻桌面卡片（34 种形态） · 托盘集群速览 · 多页原生主控制台
 
-[立即下载 v0.10.2](https://github.com/daha1216/komari-desktop-card/releases/latest) · [功能一览](#核心功能) · [快速开始](#快速开始) · [安全与隐私](#安全与隐私) · [致谢](#致谢)
+[立即下载 v0.10.3](https://github.com/daha1216/komari-desktop-card/releases/latest) · [功能一览](#核心功能) · [快速开始](#快速开始) · [低功耗模式](#低功耗模式) · [安全与隐私](#安全与隐私) · [致谢](#致谢)
 
 <br />
 
-![Komari Desktop v0.10.2 全景展示](docs/screenshots/hero-showcase.png)
+![Komari Desktop 全景展示](docs/screenshots/hero-showcase.png)
 
 </div>
 
@@ -70,12 +70,27 @@
 
 ## 快速开始
 
-1. 前往 [Releases 最新版本](https://github.com/daha1216/komari-desktop-card/releases/latest) 下载 `Komari-Desktop-MyGo-v0.10.2-windows-x64.zip`（或便携单文件 `Komari-Desktop-MyGo.exe`），解压到长期保留的可写目录后双击运行。
+1. 前往 [Releases 最新版本](https://github.com/daha1216/komari-desktop-card/releases/latest) 下载 `Komari-Desktop-MyGo-v0.10.3-windows-x64.zip`（或便携单文件 `Komari-Desktop-MyGo.exe`），解压到长期保留的可写目录后双击运行。
    - 如需免连接直接体验界面，可附加 `--demo` 参数启动演示模式。
 2. 在主控制台「连接与更新」页配置你的 Komari 面板连接方式：
    - **HTTPS 直连**：填写面板地址；公开面板留空账号密码即可，私有面板支持账号密码（含两步验证）或密钥登录。
    - **SSH 隧道**：适用于仅监听服务器本机回环端口的面板，填写 SSH 主机、端口、用户名、私钥文件、已核验的 `known_hosts` 文件及远端回环端口。程序仅建立只读转发隧道，不会向服务器部署文件或执行远端命令。
 3. 点击测试连接并保存，即可同时启用桌面悬浮卡片、主任务栏监控小组件与托盘集群速览。
+
+## 低功耗模式
+
+v0.10.3 默认减少任务栏重复绘制、卡片更新时的线路计算和历史探测数据占用。常用任务栏、偶尔查看桌面卡片的用户还可以开启低功耗模式。
+
+从托盘退出已有实例，在程序目录打开 PowerShell，运行以下命令。环境变量仅对当前终端及其启动的进程生效。
+
+```powershell
+$env:KOMARI_LOW_POWER = '1'
+.\Komari-Desktop-MyGo.exe
+```
+
+该模式关闭卡片的循环装饰动画，保留状态颜色、数据刷新和告警。手动隐藏全部卡片满 30 秒后，客户端会释放卡片窗口。再次显示会按已保存的配置重新加载，临时子页面和未提交的输入不会保留。全屏自动隐藏不会触发释放。控制台内嵌面板打开时，WebView2 仍可能驻留。
+
+要恢复默认模式，从托盘退出后直接双击程序即可。若已在 Windows 中单独设置同名环境变量，请先将其设为 `0`。
 
 ---
 
